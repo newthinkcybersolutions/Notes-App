@@ -1,0 +1,35 @@
+:root {
+  /* Colors (Modern + Professional) */
+  --primary-color: #6366f1;       /* Indigo */
+  --secondary-color: #22c55e;     /* Green */
+  --highlight-color: #f59e0b;     /* Amber */
+
+  --bg-color: #0f172a;            /* Deep Dark Blue */
+  --card-bg: #1e293b;             /* Card Background */
+  --text-color: #e2e8f0;          /* Main Text */
+  --muted-text: #94a3b8;          /* Secondary Text */
+
+  /* Typography */
+  --font-main: 'Poppins', sans-serif;
+  --font-size-sm: 16px;
+  --font-size-md: 20px;
+  --font-size-lg: 26px;
+  --font-size-xl: 38px;
+
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+
+  /* Shadows */
+  --shadow-light: 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-heavy: 0 15px 40px rgba(0,0,0,0.6);
+
+  /* Transition */
+  --transition: all 0.3s ease;
+}

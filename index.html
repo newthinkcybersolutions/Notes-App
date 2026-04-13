@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notes App</title>
+
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/utilities.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="bg-primary text-center mb-lg">
+        <h1 class="text-xl">📝 Notes App</h1>
+        <p class="text-muted mt-sm">Write and manage your notes easily</p>
+    </header>
+
+    <main class="container mt-lg">
+
+        <!-- Add Note Card -->
+        <div class="card mb-lg">
+
+            <div class="flex flex-column gap-md">
+
+                <input id="title" class="input" placeholder="Enter title...">
+
+                <textarea id="content" class="input textarea-md resize-none" placeholder="Write your note..."
+                    rows="4"></textarea>
+
+                <button class="btn btn-primary w-100" onclick="addNote()">+ Add Note</button>
+
+            </div>
+
+        </div>
+
+        <!-- Notes Section -->
+        <div id="notesContainer" class="flex align-center justify-center flex-wrap gap-md"></div>
+    </main>
+    <!-- footer -->
+    <footer class="text-center bg-primary">
+        <h3 class="text-light mb-0">&copy; 2026 <a href="https://newthinkcybersolutions.vercel.app/"
+                target="_blank">NewThink Cyber Solutions</a>. All right resevered.</h3>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
